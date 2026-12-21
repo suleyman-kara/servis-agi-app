@@ -5,12 +5,12 @@
 İstanbul'da **okul, personel ve tek seferlik servis** arayanlarla servisçileri buluşturan teklif platformu.
 Talebini yazarsın, bölgendeki servisçiler aylık fiyat teklifi verir; karşılaştırır, sana uyanı seçersin.
 
+**[Android: Google Play'den indir](https://play.google.com/store/apps/details?id=com.servisagi.app)** ·
 **[iPhone: App Store'dan indir](https://apps.apple.com/tr/app/servis-a%C4%9F%C4%B1/id6837964022)** ·
 [Web'den kullan](https://panel.servisagi.app) ·
 [Tanıtım sitesi](https://servisagi.app)
 
-> **iPhone:** App Store'da (Türkiye). **Android:** Google Play'de kapalı test sürüyor; herkese açılınca bağlantısı
-> buraya eklenecek. O zamana kadar Android'de [web'den kullanabilirsin](https://panel.servisagi.app).
+> Uygulama **Google Play**'de ve **App Store**'da (Türkiye). Bilgisayardan [web'den kullanabilirsin](https://panel.servisagi.app).
 
 ## Ekranlar
 
@@ -28,7 +28,7 @@ _Ekranlar örnek verilerle hazırlanmıştır._
 3. Teklifleri araç bilgisi ve servisçi profiliyle karşılaştırır, birini seçer. Telefon numarası yalnızca seçilen servisçiyle paylaşılır.
 
 **Servisçi (şoför, taşımacı)**
-1. Çalıştığı ilçeleri ve araçlarını ekler; şoför ve araç belgelerini (ehliyet, ruhsat, trafik sigortası, muayene vb.) yükler.
+1. Çalıştığı ilçeleri ve araçlarını ekler; şoför ve araç belgelerini (şoför kartı, ehliyet, adli sicil kaydı, araç ruhsatı) yükler.
 2. Belgeler incelenince araç teklif verebilir hale gelir, profilde **"Doğrulanmış"** rozeti görünür.
 3. Bölgesindeki açık taleplere teklif verir; boş saatleri için ilan açabilir. Eşleşince karşı tarafla uygulama içinden yazışır.
 
@@ -61,7 +61,7 @@ Bu depodaki [sürümler](https://github.com/suleyman-kara/servis-agi-app/release
 (son: 1.0.0, 07.12.2026) ve artık güncellenmiyor. Android uygulaması Google Play'e geçti.
 
 ## Durum ve iletişim
-İstanbul'da hizmet veriyor. iPhone uygulaması App Store'da, Android uygulaması Google Play kapalı testinde.
+İstanbul'da hizmet veriyor. Android uygulaması Google Play'de, iPhone uygulaması App Store'da.
 
 Geri bildirim ve iletişim: **destek@servisagi.app** (uygulamada Hesabım → Geri bildirim gönder).
 
